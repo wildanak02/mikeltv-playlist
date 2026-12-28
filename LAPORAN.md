@@ -1,9 +1,9 @@
-# Laporan link, 2026-12-28 12.01 WIB
+# Laporan link, 2026-12-28 13.18 WIB
 
 Diperiksa dari: **ID**
 
-- Link hidup: **165** dari 165
-- Channel yang punya link: **127** dari 145
+- Link hidup: **171** dari 173
+- Channel yang punya link: **132** dari 150
 
 ## Baru dinyatakan mati (0)
 
@@ -13,9 +13,12 @@ Tidak ada.
 
 Tidak ada.
 
-## Dalam pengawasan, masih ditampilkan (0)
+## Dalam pengawasan, masih ditampilkan (2)
 
-Tidak ada.
+| Channel | Host | Sebab | Gagal beruntun |
+|---|---|---|---|
+| The Indonesia Channel | restreamer.indonusa.id | timed out | 1 |
+| Top Barca | amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv | HTTP 403 | 1 |
 
 ## Channel tanpa link (18)
 
