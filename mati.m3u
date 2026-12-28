@@ -1,2 +1,8 @@
 #EXTM3U x-mikel-updated="2026-12-28"
 # Dibuat otomatis oleh cek_link.py. Daftar link mati; jangan disunting.
+# DNS tidak ditemukan, terakhir hidup: 2026-12-28
+#EXTINF:-1 tvg-id="theindonesiachannel" group-title="Nasional" x-mikel-number="51" x-mikel-status="PROBLEM",The Indonesia Channel
+https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+# HTTP 403, terakhir hidup: belum pernah
+#EXTINF:-1 tvg-id="topbarca" group-title="Olahraga" x-mikel-number="315" x-mikel-status="PROBLEM" x-mikel-tag="bola",Top Barca
+https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8

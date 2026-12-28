@@ -488,3 +488,19 @@ https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
 https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 #EXTINF:-1 tvg-id="ugtv" group-title="Daerah" x-mikel-number="969" x-mikel-status="OK",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
+#EXTINF:-1 tvg-id="mnctv" group-title="Nasional" x-mikel-number="7" x-mikel-status="OK" x-mikel-tag="bola",MNCTV
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://rplus.inisemar.my.id/mnctv.m3u8
+#EXTINF:-1 tvg-id="gtv" group-title="Nasional" x-mikel-number="8" x-mikel-status="OK" x-mikel-tag="bola",GTV
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://rplus.inisemar.my.id/gtv.m3u8
+#EXTINF:-1 tvg-id="inews" group-title="Berita" x-mikel-number="16" x-mikel-status="OK",iNews
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://rplus.inisemar.my.id/inews.m3u8
+#EXTINF:-1 tvg-id="inews" group-title="Berita" x-mikel-number="16" x-mikel-status="OK",iNews
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8

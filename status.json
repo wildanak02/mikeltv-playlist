@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-28T13:18+07:00",
+ "diperiksa": "2026-12-28T15:21+07:00",
  "negara": "ID",
  "link": {
   "https://rplus.inisemar.my.id/rcti.m3u8": {
@@ -402,10 +402,10 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8": {
-   "gagal": 1,
-   "mati": false,
-   "hasil": "ragu",
-   "sebab": "timed out",
+   "gagal": 2,
+   "mati": true,
+   "hasil": "gagal",
+   "sebab": "DNS tidak ditemukan",
    "terakhir_hidup": "2026-12-28"
   },
   "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8": {
@@ -521,8 +521,8 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8": {
-   "gagal": 1,
-   "mati": false,
+   "gagal": 2,
+   "mati": true,
    "hasil": "ragu",
    "sebab": "HTTP 403"
   },
@@ -695,10 +695,10 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "timed out",
    "terakhir_hidup": "2026-12-28"
   },
   "http://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8": {
@@ -1206,6 +1206,34 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8": {
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
+   "terakhir_hidup": "2026-12-28"
+  },
+  "https://rplus.inisemar.my.id/mnctv.m3u8": {
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
+   "terakhir_hidup": "2026-12-28"
+  },
+  "https://rplus.inisemar.my.id/gtv.m3u8": {
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
+   "terakhir_hidup": "2026-12-28"
+  },
+  "https://rplus.inisemar.my.id/inews.m3u8": {
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
+   "terakhir_hidup": "2026-12-28"
+  },
+  "https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8": {
    "gagal": 0,
    "mati": false,
    "hasil": "hidup",
