@@ -1,0 +1,474 @@
+#EXTM3U x-mikel-updated="2026-12-28"
+# Mikel TV. Sumber urutan pertama dicoba lebih dulu. Nomor channel lama jangan diubah.
+# x-mikel-status="PROBLEM" tanpa URL = channel sedang mati. x-mikel-tag="bola" = tampil di Live Bola.
+#EXTINF:-1 tvg-id="rcti" group-title="Nasional" x-mikel-number="1" x-mikel-status="OK" x-mikel-tag="bola",RCTI
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#EXTVLCOPT:http-user-agent=android-R+
+https://rplus.inisemar.my.id/rcti.m3u8
+#EXTINF:-1 tvg-id="indosiar" group-title="Nasional" x-mikel-number="3" x-mikel-status="OK" x-mikel-tag="bola",Indosiar
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
+#EXTINF:-1 tvg-id="transtv" group-title="Nasional" x-mikel-number="4" x-mikel-status="OK",Trans TV
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="transtv" group-title="Nasional" x-mikel-number="4" x-mikel-status="OK",Trans TV
+https://live.cnnindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="trans7" group-title="Nasional" x-mikel-number="5" x-mikel-status="OK" x-mikel-tag="bola",Trans7
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="trans7" group-title="Nasional" x-mikel-number="5" x-mikel-status="OK" x-mikel-tag="bola",Trans7
+https://live.cnnindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="tvone" group-title="Berita" x-mikel-number="9" x-mikel-status="OK",tvOne
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
+#EXTINF:-1 tvg-id="tvone" group-title="Berita" x-mikel-number="9" x-mikel-status="OK",tvOne
+https://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
+#EXTINF:-1 tvg-id="tvone" group-title="Berita" x-mikel-number="9" x-mikel-status="OK",tvOne
+#EXTVLCOPT:http-referrer=http://www.dens.tv/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+http://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
+#EXTINF:-1 tvg-id="metrotv" group-title="Berita" x-mikel-number="10" x-mikel-status="OK",Metro TV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/01.m3u8
+#EXTINF:-1 tvg-id="metrotv" group-title="Berita" x-mikel-number="10" x-mikel-status="OK",Metro TV
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
+#EXTINF:-1 tvg-id="metrotv" group-title="Berita" x-mikel-number="10" x-mikel-status="OK",Metro TV
+http://op-flashcon-digdayahd-1.dens.tv/h/h12/01.m3u8
+#EXTINF:-1 tvg-id="kompastv" group-title="Berita" x-mikel-number="11" x-mikel-status="OK",Kompas TV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/01.m3u8
+#EXTINF:-1 tvg-id="kompastv" group-title="Berita" x-mikel-number="11" x-mikel-status="OK",Kompas TV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
+#EXTINF:-1 tvg-id="cnnindonesia" group-title="Berita" x-mikel-number="12" x-mikel-status="OK",CNN Indonesia
+https://live.cnnindonesia.com/livecnn/smil:cnntv/playlist.m3u8
+#EXTINF:-1 tvg-id="cnnindonesia" group-title="Berita" x-mikel-number="12" x-mikel-status="OK",CNN Indonesia
+https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8
+#EXTINF:-1 tvg-id="cnnindonesia" group-title="Berita" x-mikel-number="12" x-mikel-status="OK",CNN Indonesia
+#EXTVLCOPT:http-referrer=https://www.cnnindonesia.com/
+https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8
+#EXTINF:-1 tvg-id="cnbcindonesia" group-title="Berita" x-mikel-number="13" x-mikel-status="OK",CNBC Indonesia
+https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8
+#EXTINF:-1 tvg-id="beritasatu" group-title="Berita" x-mikel-number="14" x-mikel-status="OK",BeritaSatu
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/S1/mnf.m3u8
+#EXTINF:-1 tvg-id="beritasatu" group-title="Berita" x-mikel-number="14" x-mikel-status="OK",BeritaSatu
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/S2/mnf.m3u8
+#EXTINF:-1 tvg-id="beritasatu" group-title="Berita" x-mikel-number="14" x-mikel-status="OK",BeritaSatu
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu
+#EXTINF:-1 tvg-id="tvri" group-title="Berita" x-mikel-number="15" x-mikel-status="OK",TVRI
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1 tvg-id="tvri" group-title="Berita" x-mikel-number="15" x-mikel-status="OK",TVRI
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h17/01.m3u8
+#EXTINF:-1 tvg-id="tvri" group-title="Berita" x-mikel-number="15" x-mikel-status="OK",TVRI
+https://op-flashcon-digdayahd-1.dens.tv/h/h17/index.m3u8?app_type=web&userid=lite&chname=TVRI
+#EXTINF:-1 tvg-id="moji" group-title="Nasional" x-mikel-number="17" x-mikel-status="OK" x-mikel-tag="bola",Moji
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-group1-densxvisionhd-1.dens.tv/h/h207/02.m3u8
+#EXTINF:-1 tvg-id="moji" group-title="Nasional" x-mikel-number="17" x-mikel-status="OK" x-mikel-tag="bola",Moji
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
+#EXTINF:-1 tvg-id="moji" group-title="Nasional" x-mikel-number="17" x-mikel-status="OK" x-mikel-tag="bola",Moji
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+#EXTINF:-1 tvg-id="rtv" group-title="Nasional" x-mikel-number="18" x-mikel-status="OK",RTV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h10/01.m3u8
+#EXTINF:-1 tvg-id="rtv" group-title="Nasional" x-mikel-number="18" x-mikel-status="OK",RTV
+https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
+#EXTINF:-1 tvg-id="btv" group-title="Nasional" x-mikel-number="19" x-mikel-status="OK",BTV
+https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
+#EXTINF:-1 tvg-id="btv" group-title="Nasional" x-mikel-number="19" x-mikel-status="OK",BTV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h313/S1/mnf.m3u8
+#EXTINF:-1 tvg-id="btv" group-title="Nasional" x-mikel-number="19" x-mikel-status="OK",BTV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV
+#EXTINF:-1 tvg-id="net" group-title="Nasional" x-mikel-number="20" x-mikel-status="OK",NET
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/01.m3u8
+#EXTINF:-1 tvg-id="net" group-title="Nasional" x-mikel-number="20" x-mikel-status="OK",NET
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
+#EXTINF:-1 tvg-id="channeljowo" group-title="Nasional" x-mikel-number="22" x-mikel-status="OK",Channel Jowo
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8
+#EXTINF:-1 tvg-id="channeljowo" group-title="Nasional" x-mikel-number="22" x-mikel-status="OK",Channel Jowo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo
+#EXTINF:-1 tvg-id="channeljowo" group-title="Nasional" x-mikel-number="22" x-mikel-status="OK",Channel Jowo
+https://khano.nng.cloudns.us/live/m3u8/id/1de333734b1b7e0.m3u8
+#EXTINF:-1 tvg-id="daaitv" group-title="Nasional" x-mikel-number="23" x-mikel-status="OK",DAAI TV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h16/01.m3u8
+#EXTINF:-1 tvg-id="daaitv" group-title="Nasional" x-mikel-number="23" x-mikel-status="OK",DAAI TV
+https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
+#EXTINF:-1 tvg-id="densfoodchannel" group-title="Nasional" x-mikel-number="24" x-mikel-status="OK",Dens Food Channel
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1 tvg-id="garudatv" group-title="Nasional" x-mikel-number="27" x-mikel-status="OK",Garuda TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://tvstreamcast.com/garudatv.m3u8
+#EXTINF:-1 tvg-id="indonesianatv" group-title="Nasional" x-mikel-number="29" x-mikel-status="OK",Indonesiana.TV
+https://tvstreamcast.com/indonesiana.m3u8
+#EXTINF:-1 tvg-id="jawapostvjakarta" group-title="Nasional" x-mikel-number="30" x-mikel-status="OK",Jawa Pos TV Jakarta
+http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="jtv" group-title="Nasional" x-mikel-number="31" x-mikel-status="PROBLEM",JTV
+#EXTINF:-1 tvg-id="magnachannel" group-title="Nasional" x-mikel-number="32" x-mikel-status="OK",Magna Channel
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h24/01.m3u8
+#EXTINF:-1 tvg-id="magnachannel" group-title="Nasional" x-mikel-number="32" x-mikel-status="OK",Magna Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h24/index.m3u8
+#EXTINF:-1 tvg-id="magnachannel" group-title="Nasional" x-mikel-number="32" x-mikel-status="OK",Magna Channel
+https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="nusantaratv" group-title="Nasional" x-mikel-number="33" x-mikel-status="OK",Nusantara TV
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8?app_type=web&userid=lite&chname=Nusantara_TV_NTV-
+#EXTINF:-1 tvg-id="nusantaratv" group-title="Nasional" x-mikel-number="33" x-mikel-status="OK",Nusantara TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+https://op-flashcon-digdayahd-1.dens.tv/h/h37/index.m3u8
+#EXTINF:-1 tvg-id="tv9nusantara" group-title="Nasional" x-mikel-number="34" x-mikel-status="OK",TV 9 Nusantara
+https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+#EXTINF:-1 tvg-id="tvriworld" group-title="Nasional" x-mikel-number="35" x-mikel-status="OK",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+#EXTINF:-1 tvg-id="tvriworld" group-title="Nasional" x-mikel-number="35" x-mikel-status="OK",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld-avc1_900000=10002-mp4a_96000=20002.m3u8
+#EXTINF:-1 tvg-id="uchannel" group-title="Nasional" x-mikel-number="36" x-mikel-status="OK",U Channel
+https://srs.u-channel.tv/live/uchannel-tv.m3u8
+#EXTINF:-1 tvg-id="denslifestyle" group-title="Nasional" x-mikel-number="47" x-mikel-status="OK",Dens Life Style
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+https://op-flashcon-digdayahd-1.dens.tv/h/h222/02.m3u8
+#EXTINF:-1 tvg-id="densshowbizz" group-title="Nasional" x-mikel-number="48" x-mikel-status="OK",DENS Show Bizz
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h244/index.m3u8
+#EXTINF:-1 tvg-id="densshowbizz" group-title="Nasional" x-mikel-number="48" x-mikel-status="OK",DENS Show Bizz
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0/v2206
+https://op-flashcon-digdayahd-1.dens.tv/h/h244/02.m3u8
+#EXTINF:-1 tvg-id="iamchannel" group-title="Nasional" x-mikel-number="49" x-mikel-status="OK",I Am Channel
+https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
+#EXTINF:-1 tvg-id="mdtv" group-title="Nasional" x-mikel-number="50" x-mikel-status="OK",MDTV
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
+#EXTINF:-1 tvg-id="theindonesiachannel" group-title="Nasional" x-mikel-number="51" x-mikel-status="OK",The Indonesia Channel
+https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
+#EXTINF:-1 tvg-id="axnasiaindonesia" group-title="Film" x-mikel-number="101" x-mikel-status="PROBLEM",AXN Asia Indonesia
+#EXTINF:-1 tvg-id="cinemaxasia" group-title="Film" x-mikel-number="106" x-mikel-status="PROBLEM",Cinemax Asia
+#EXTINF:-1 tvg-id="fxlife" group-title="Film" x-mikel-number="109" x-mikel-status="PROBLEM",FX Life
+#EXTINF:-1 tvg-id="hbohits" group-title="Film" x-mikel-number="114" x-mikel-status="PROBLEM",HBO Hits (US)
+#EXTINF:-1 tvg-id="hbohitsasia" group-title="Film" x-mikel-number="115" x-mikel-status="PROBLEM",HBO Hits Asia
+#EXTINF:-1 tvg-id="hbosignatureasia" group-title="Film" x-mikel-number="116" x-mikel-status="PROBLEM",HBO Signature Asia
+#EXTINF:-1 tvg-id="tcmeast" group-title="Film" x-mikel-number="123" x-mikel-status="PROBLEM",TCM East
+#EXTINF:-1 tvg-id="tcmwest" group-title="Film" x-mikel-number="124" x-mikel-status="PROBLEM",TCM West
+#EXTINF:-1 tvg-id="babysharktv" group-title="Anak" x-mikel-number="201" x-mikel-status="OK",Baby Shark TV
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="babysharktv" group-title="Anak" x-mikel-number="201" x-mikel-status="OK",Baby Shark TV
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="moonbugkids" group-title="Anak" x-mikel-number="204" x-mikel-status="OK",Moonbug Kids
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="vtv" group-title="Anak" x-mikel-number="205" x-mikel-status="PROBLEM",VTV HD
+#EXTINF:-1 tvg-id="beinsportsusa" group-title="Olahraga" x-mikel-number="301" x-mikel-status="PROBLEM",beIN Sports USA
+#EXTINF:-1 tvg-id="beinsportsxtra" group-title="Olahraga" x-mikel-number="302" x-mikel-status="OK" x-mikel-tag="bola",beIN Sports XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beinsportsxtra" group-title="Olahraga" x-mikel-number="302" x-mikel-status="OK" x-mikel-tag="bola",beIN Sports XTRA
+https://bein-xtra-bein.amagi.tv/playlistR720P.m3u8
+#EXTINF:-1 tvg-id="beinsportsxtra" group-title="Olahraga" x-mikel-number="302" x-mikel-status="OK" x-mikel-tag="bola",beIN Sports XTRA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://d9ssxzmclhfo4.cloudfront.net/bein_sports.m3u8
+#EXTINF:-1 tvg-id="beinsportsxtraenespaol" group-title="Olahraga" x-mikel-number="303" x-mikel-status="OK" x-mikel-tag="bola",beIN Sports XTRA en Español
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-id="daznringside" group-title="Olahraga" x-mikel-number="304" x-mikel-status="PROBLEM",DAZN Ringside
+#EXTINF:-1 tvg-id="f1channel" group-title="Olahraga" x-mikel-number="305" x-mikel-status="PROBLEM",F1 Channel
+#EXTINF:-1 tvg-id="premiersports1ph" group-title="Olahraga" x-mikel-number="307" x-mikel-status="PROBLEM",Premier Sports 1 PH
+#EXTINF:-1 tvg-id="premiersports2ph" group-title="Olahraga" x-mikel-number="308" x-mikel-status="PROBLEM",Premier Sports 2 PH
+#EXTINF:-1 tvg-id="tracesportstars" group-title="Olahraga" x-mikel-number="309" x-mikel-status="OK" x-mikel-tag="bola",Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beinsportsxtrach3" group-title="Olahraga" x-mikel-number="310" x-mikel-status="OK" x-mikel-tag="bola",beIN Sports XTRA 3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="eurovisionsport" group-title="Olahraga" x-mikel-number="311" x-mikel-status="OK" x-mikel-tag="bola",Eurovision Sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="tvrisport" group-title="Olahraga" x-mikel-number="312" x-mikel-status="OK" x-mikel-tag="bola",TVRI Sport
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+#EXTINF:-1 tvg-id="abcnews" group-title="Berita" x-mikel-number="401" x-mikel-status="OK",ABC News (Australia)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="aljazeeraenglish" group-title="Berita" x-mikel-number="402" x-mikel-status="OK",Al Jazeera English
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h43/index.m3u8?app_type=web&userid=lite&chname=Al_Jazeera_English
+#EXTINF:-1 tvg-id="aljazeeraenglish" group-title="Berita" x-mikel-number="402" x-mikel-status="OK",Al Jazeera English
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="astroawani" group-title="Berita" x-mikel-number="403" x-mikel-status="OK",Astro Awani
+https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
+#EXTINF:-1 tvg-id="beritartm" group-title="Berita" x-mikel-number="406" x-mikel-status="OK",Berita RTM
+https://d25tgymtnqzu8s.cloudfront.net/main/VPxRb6/dl_1080p.m3u8
+#EXTINF:-1 tvg-id="cctv4" group-title="Berita" x-mikel-number="407" x-mikel-status="OK",CCTV-4
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h22/index.m3u8?app_type=web&userid=lite&chname=CCTV-4
+#EXTINF:-1 tvg-id="cna" group-title="Berita" x-mikel-number="408" x-mikel-status="OK",CNA (Singapura)
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="dwenglish" group-title="Berita" x-mikel-number="409" x-mikel-status="OK",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="france24" group-title="Berita" x-mikel-number="410" x-mikel-status="OK",France 24 (Prancis)
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h14/index.m3u8?app_type=web&userid=lite&chname=France_24
+#EXTINF:-1 tvg-id="france24english" group-title="Berita" x-mikel-number="411" x-mikel-status="PROBLEM",France 24 English
+#EXTINF:-1 tvg-id="nhkworldjapan" group-title="Berita" x-mikel-number="412" x-mikel-status="OK",NHK World Japan
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h23/index.m3u8?app_type=web&userid=lite&chname=NHK_WORLD-JAPAN
+#EXTINF:-1 tvg-id="nhkworldjapan" group-title="Berita" x-mikel-number="412" x-mikel-status="OK",NHK World Japan
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 tvg-id="skynews" group-title="Berita" x-mikel-number="413" x-mikel-status="OK",Sky News (UK)
+https://d25w9q07b2mtmw.cloudfront.net/live/master.m3u8
+#EXTINF:-1 tvg-id="skynewsaustralia" group-title="Berita" x-mikel-number="414" x-mikel-status="OK",Sky News Australia (News24)
+https://amg00663-skynews-skynewsau-samsungau-r7n40.amagi.tv/playlist/amg00663-skynews-skynewsau-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="trtworld" group-title="Berita" x-mikel-number="415" x-mikel-status="OK",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="bnchannel" group-title="Berita" x-mikel-number="416" x-mikel-status="OK",BN Channel
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://op-flashcon-digdayahd-1.dens.tv/h/h108/index.m3u8
+#EXTINF:-1 tvg-id="bnchannel" group-title="Berita" x-mikel-number="416" x-mikel-status="OK",BN Channel
+https://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccf.m3u8
+#EXTINF:-1 tvg-id="bnchannel" group-title="Berita" x-mikel-number="416" x-mikel-status="OK",BN Channel
+http://cdn.nng.cloudns.us/live/m3u8/id/6183ec225226ccf.m3u8
+#EXTINF:-1 tvg-id="musicinformationchannel" group-title="Musik" x-mikel-number="502" x-mikel-status="OK",Music Information Channel
+https://mic.siar.us/mic/live/mic.m3u8
+#EXTINF:-1 tvg-id="traceurban" group-title="Musik" x-mikel-number="503" x-mikel-status="OK",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ahsantv" group-title="Religi" x-mikel-number="601" x-mikel-status="OK",Ahsan TV
+https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
+#EXTINF:-1 tvg-id="albahjahtv" group-title="Religi" x-mikel-number="602" x-mikel-status="OK",Al-Bahjah TV
+http://202.150.161.117:8000/play/AlBahjahTV
+#EXTINF:-1 tvg-id="dmitv" group-title="Religi" x-mikel-number="603" x-mikel-status="OK",DMI TV
+https://tvstreamcast.com/tawaftv.m3u8
+#EXTINF:-1 tvg-id="madanitv" group-title="Religi" x-mikel-number="604" x-mikel-status="OK",Madani TV
+https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="rodjatv" group-title="Religi" x-mikel-number="605" x-mikel-status="OK",Rodja TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
+http://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8
+#EXTINF:-1 tvg-id="mqtv" group-title="Religi" x-mikel-number="606" x-mikel-status="OK",MQTV
+https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 tvg-id="mqtv" group-title="Religi" x-mikel-number="606" x-mikel-status="OK",MQTV
+https://wahyu1ptv.pages.dev/MQTV-HD.m3u8
+#EXTINF:-1 tvg-id="salamtv" group-title="Religi" x-mikel-number="607" x-mikel-status="OK",Salam TV
+https://live.salamtelevisi.com/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="surautv" group-title="Religi" x-mikel-number="608" x-mikel-status="OK",Surau TV
+https://surau-tv-rtmp-surautv.ltjafv.easypanel.host/hls/surautv.m3u8
+#EXTINF:-1 tvg-id="tvmu" group-title="Religi" x-mikel-number="609" x-mikel-status="OK",TV Mu
+https://e.siar.us/live/tvmu.m3u8
+#EXTINF:-1 tvg-id="cnaoriginals" group-title="Dokumenter" x-mikel-number="701" x-mikel-status="OK",CNA Originals
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="historyasia" group-title="Dokumenter" x-mikel-number="703" x-mikel-status="PROBLEM",History Asia
+#EXTINF:-1 tvg-id="kbsworld" group-title="Gaya Hidup" x-mikel-number="802" x-mikel-status="PROBLEM",KBS World
+#EXTINF:-1 tvg-id="tv5mondeasie" group-title="Gaya Hidup" x-mikel-number="803" x-mikel-status="OK",TV5Monde Asie
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://op-flashcon-digdayahd-1.dens.tv/h/h312/index.m3u8?app_type=web&userid=lite&chname=TV5MONDE_ASIE
+#EXTINF:-1 tvg-id="tv5mondestyle" group-title="Gaya Hidup" x-mikel-number="804" x-mikel-status="OK",TV5Monde Style
+https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/index.m3u8
+#EXTINF:-1 tvg-id="arirang" group-title="Internasional" x-mikel-number="901" x-mikel-status="OK",Arirang
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="bbcearth" group-title="Internasional" x-mikel-number="902" x-mikel-status="OK",BBC Earth
+https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
+#EXTINF:-1 tvg-id="banjartv" group-title="Daerah" x-mikel-number="911" x-mikel-status="OK",Banjar TV
+https://banjartv.siar.us/banjartv/live/playlist.m3u8
+#EXTINF:-1 tvg-id="batamtv" group-title="Daerah" x-mikel-number="912" x-mikel-status="OK",Batam TV
+http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="bmstv" group-title="Daerah" x-mikel-number="913" x-mikel-status="OK",BMS TV
+https://5bf7b725107e5.streamlock.net/bmstv/bmstv/playlist.m3u8
+#EXTINF:-1 tvg-id="brtv" group-title="Daerah" x-mikel-number="914" x-mikel-status="OK",BRTV
+https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
+#EXTINF:-1 tvg-id="bungotv" group-title="Daerah" x-mikel-number="915" x-mikel-status="OK",Bungo TV
+https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+#EXTINF:-1 tvg-id="carubantv" group-title="Daerah" x-mikel-number="916" x-mikel-status="OK",Caruban TV
+https://stream.carubantv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="efarinatv" group-title="Daerah" x-mikel-number="917" x-mikel-status="OK",Efarina TV
+https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
+#EXTINF:-1 tvg-id="jambitv" group-title="Daerah" x-mikel-number="918" x-mikel-status="OK",Jambi TV
+https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
+#EXTINF:-1 tvg-id="jowochannel" group-title="Daerah" x-mikel-number="919" x-mikel-status="OK",Jowo Channel
+https://raw.githubusercontent.com/warningfm/streams/refs/heads/master/live/m3u8/id/1de333734b1b7e0.m3u8
+#EXTINF:-1 tvg-id="jtvmalang" group-title="Daerah" x-mikel-number="920" x-mikel-status="OK",JTV Malang
+http://122.248.43.242:1935/JTVMALANG/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="kawanuatv" group-title="Daerah" x-mikel-number="921" x-mikel-status="OK",Kawanua TV
+http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="kilisucitv" group-title="Daerah" x-mikel-number="922" x-mikel-status="OK",Kilisuci TV
+https://5bf7b725107e5.streamlock.net/kstv/kstv/playlist.m3u8
+#EXTINF:-1 tvg-id="lingkartv" group-title="Daerah" x-mikel-number="923" x-mikel-status="OK",LingkarTV
+https://lingkartv.my.id/hls/lingkartv.m3u8
+#EXTINF:-1 tvg-id="pktv" group-title="Daerah" x-mikel-number="924" x-mikel-status="OK",PKTV
+https://streaming.id18.tunnel.my.id/hls/stream.m3u8
+#EXTINF:-1 tvg-id="pontv" group-title="Daerah" x-mikel-number="925" x-mikel-status="OK",PONTV
+http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="riautv" group-title="Daerah" x-mikel-number="926" x-mikel-status="OK",Riau TV
+http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="saliratv" group-title="Daerah" x-mikel-number="927" x-mikel-status="OK",Salira TV
+https://live.salira.tv/p/3870/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="saliratv" group-title="Daerah" x-mikel-number="927" x-mikel-status="OK",Salira TV
+https://live.salira.tv:3870/stream/play.m3u8
+#EXTINF:-1 tvg-id="sangajitv" group-title="Daerah" x-mikel-number="928" x-mikel-status="OK",Sangaji TV
+#EXTVLCOPT:http-referrer=https://sangajitv.co.id/
+https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
+#EXTINF:-1 tvg-id="smtv" group-title="Daerah" x-mikel-number="929" x-mikel-status="OK",SMTV
+https://e.siar.us/live/smtv.m3u8
+#EXTINF:-1 tvg-id="staratv" group-title="Daerah" x-mikel-number="930" x-mikel-status="OK",Stara TV
+https://stream.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="staratvbandung" group-title="Daerah" x-mikel-number="931" x-mikel-status="OK",Stara TV Bandung
+https://bandung.staratv.id/hls/stream.m3u8
+#EXTINF:-1 tvg-id="staratvbandung" group-title="Daerah" x-mikel-number="931" x-mikel-status="OK",Stara TV Bandung
+https://bandung.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="staratvbanyumas" group-title="Daerah" x-mikel-number="932" x-mikel-status="OK",Stara TV Banyumas
+https://banyumas.staratv.id/hls/stream.m3u8
+#EXTINF:-1 tvg-id="staratvbojonegoro" group-title="Daerah" x-mikel-number="933" x-mikel-status="OK",Stara TV Bojonegoro
+https://bojonegoro.staratv.id/hls/stream.m3u8
+#EXTINF:-1 tvg-id="staratvcianjur" group-title="Daerah" x-mikel-number="934" x-mikel-status="OK",Stara TV Cianjur
+https://cianjur.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="staratvjakarta" group-title="Daerah" x-mikel-number="935" x-mikel-status="OK",Stara TV Jakarta
+https://jakarta.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="staratvmalang" group-title="Daerah" x-mikel-number="936" x-mikel-status="OK",Stara TV Malang
+https://malang.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="staratvparahyangan" group-title="Daerah" x-mikel-number="937" x-mikel-status="OK",Stara TV Parahyangan
+https://parahyangan.staratv.id/hls/0/stream.m3u8
+#EXTINF:-1 tvg-id="suarasurabayavisualradio" group-title="Daerah" x-mikel-number="938" x-mikel-status="OK",Suara Surabaya Visual Radio
+https://ssfm.siar.us/ssfm/live/playlist.m3u8
+#EXTINF:-1 tvg-id="tvtabalong" group-title="Daerah" x-mikel-number="939" x-mikel-status="OK",TV Tabalong
+https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
+#EXTINF:-1 tvg-id="tvriaceh" group-title="Daerah" x-mikel-number="940" x-mikel-status="OK",TVRI Aceh
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
+#EXTINF:-1 tvg-id="tvriambon" group-title="Daerah" x-mikel-number="941" x-mikel-status="OK",TVRI Ambon
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8
+#EXTINF:-1 tvg-id="tvribabel" group-title="Daerah" x-mikel-number="942" x-mikel-status="OK",TVRI Babel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8
+#EXTINF:-1 tvg-id="tvribali" group-title="Daerah" x-mikel-number="943" x-mikel-status="OK",TVRI Bali
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
+#EXTINF:-1 tvg-id="tvribengkulu" group-title="Daerah" x-mikel-number="944" x-mikel-status="OK",TVRI Bengkulu
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8
+#EXTINF:-1 tvg-id="tvridki" group-title="Daerah" x-mikel-number="945" x-mikel-status="OK",TVRI DKI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
+#EXTINF:-1 tvg-id="tvrigorontalo" group-title="Daerah" x-mikel-number="946" x-mikel-status="OK",TVRI Gorontalo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8
+#EXTINF:-1 tvg-id="tvrijabar" group-title="Daerah" x-mikel-number="947" x-mikel-status="OK",TVRI Jabar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
+#EXTINF:-1 tvg-id="tvrijambi" group-title="Daerah" x-mikel-number="948" x-mikel-status="OK",TVRI Jambi
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
+#EXTINF:-1 tvg-id="tvrijateng" group-title="Daerah" x-mikel-number="949" x-mikel-status="OK",TVRI Jateng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
+#EXTINF:-1 tvg-id="tvrijatim" group-title="Daerah" x-mikel-number="950" x-mikel-status="OK",TVRI Jatim
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8
+#EXTINF:-1 tvg-id="tvrikalbar" group-title="Daerah" x-mikel-number="951" x-mikel-status="OK",TVRI Kalbar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8
+#EXTINF:-1 tvg-id="tvrikalsel" group-title="Daerah" x-mikel-number="952" x-mikel-status="OK",TVRI Kalsel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
+#EXTINF:-1 tvg-id="tvrikalteng" group-title="Daerah" x-mikel-number="953" x-mikel-status="OK",TVRI Kalteng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
+#EXTINF:-1 tvg-id="tvrikaltim" group-title="Daerah" x-mikel-number="954" x-mikel-status="OK",TVRI Kaltim
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
+#EXTINF:-1 tvg-id="tvrilampung" group-title="Daerah" x-mikel-number="955" x-mikel-status="OK",TVRI Lampung
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
+#EXTINF:-1 tvg-id="tvrintb" group-title="Daerah" x-mikel-number="956" x-mikel-status="OK",TVRI NTB
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
+#EXTINF:-1 tvg-id="tvrintt" group-title="Daerah" x-mikel-number="957" x-mikel-status="OK",TVRI NTT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
+#EXTINF:-1 tvg-id="tvripapua" group-title="Daerah" x-mikel-number="958" x-mikel-status="OK",TVRI Papua
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
+#EXTINF:-1 tvg-id="tvripapuabarat" group-title="Daerah" x-mikel-number="959" x-mikel-status="OK",TVRI Papua Barat
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
+#EXTINF:-1 tvg-id="tvririau" group-title="Daerah" x-mikel-number="960" x-mikel-status="OK",TVRI Riau
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8
+#EXTINF:-1 tvg-id="tvririau" group-title="Daerah" x-mikel-number="960" x-mikel-status="OK",TVRI Riau
+https://ott-balancer.tvri.go.id/live/eds/Riau/hlstl/Riau.m3u8
+#EXTINF:-1 tvg-id="tvrisulbar" group-title="Daerah" x-mikel-number="961" x-mikel-status="OK",TVRI Sulbar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
+#EXTINF:-1 tvg-id="tvrisulsel" group-title="Daerah" x-mikel-number="962" x-mikel-status="OK",TVRI Sulsel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
+#EXTINF:-1 tvg-id="tvrisulteng" group-title="Daerah" x-mikel-number="963" x-mikel-status="OK",TVRI Sulteng
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
+#EXTINF:-1 tvg-id="tvrisulut" group-title="Daerah" x-mikel-number="964" x-mikel-status="OK",TVRI Sulut
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
+#EXTINF:-1 tvg-id="tvrisumbar" group-title="Daerah" x-mikel-number="965" x-mikel-status="OK",TVRI Sumbar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
+#EXTINF:-1 tvg-id="tvrisumsel" group-title="Daerah" x-mikel-number="966" x-mikel-status="OK",TVRI Sumsel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
+#EXTINF:-1 tvg-id="tvrisumut" group-title="Daerah" x-mikel-number="967" x-mikel-status="OK",TVRI Sumut
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
+#EXTINF:-1 tvg-id="tvriyogyakarta" group-title="Daerah" x-mikel-number="968" x-mikel-status="OK",TVRI Yogyakarta
+https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
+#EXTINF:-1 tvg-id="ugtv" group-title="Daerah" x-mikel-number="969" x-mikel-status="OK",UGTV
+https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8

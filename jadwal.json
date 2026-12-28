@@ -1,0 +1,28 @@
+{
+ "format": 1,
+ "updated": "2026-12-28T11:30+07:00",
+ "matches": [
+  {
+   "start": "2026-12-28T15:30+07:00",
+   "home": "Arema FC",
+   "away": "Persita Tangerang",
+   "league": "BRI Super League",
+   "channel": "indosiar",
+   "sources": [
+    "https://www.goal.com/id/berita/jadwal-siaran-langsung-sepakbola/1qomojcjyge9n1nr2voxutdc1n",
+    "https://www.bola.com/indonesia/read/8360763/jadwal-siaran-langsung-bri-super-league-hari-ini-saksikan-di-indosiar-dan-vidio"
+   ]
+  },
+  {
+   "start": "2026-12-28T19:00+07:00",
+   "home": "Borneo FC",
+   "away": "Madura United",
+   "league": "BRI Super League",
+   "channel": "indosiar",
+   "sources": [
+    "https://www.goal.com/id/berita/jadwal-siaran-langsung-sepakbola/1qomojcjyge9n1nr2voxutdc1n",
+    "https://www.bola.com/indonesia/read/8360763/jadwal-siaran-langsung-bri-super-league-hari-ini-saksikan-di-indosiar-dan-vidio"
+   ]
+  }
+ ]
+}
