@@ -1,11 +1,12 @@
 {
-  "code": 15,
-  "name": "2.3.2",
-  "apk": "MikelTV-2.3.2.apk",
-  "sha256": "f71d41ef6268472ae7d8f646e96baeacd0afa1e379cba5afc5fb2bfa2d611cc8",
-  "size": 4366189,
+  "code": 16,
+  "name": "2.3.3",
+  "apk": "MikelTV-2.3.3.apk",
+  "sha256": "b3c8464ae9f44637f51e9387ff0d7c133febf4c599a89559e5f500a18e91bd44",
+  "size": 4366217,
   "baru": [
-    "Perbaikan: daftar channel online tidak termuat di HP yang pernah memakai versi lama",
-    "MNCTV, GTV, dan iNews kembali lewat daftar online"
+    "Trans TV, Trans7, CNN, dan CNBC: tombol Buka Siaran Resmi saat server siarannya mati",
+    "TVRI kembali ke TVRI Nasional, Garuda TV diperbaiki",
+    "Daftar bawaan memuat MNCTV, GTV, dan iNews"
   ]
 }

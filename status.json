@@ -1,5 +1,5 @@
 {
- "diperiksa": "2026-12-28T15:21+07:00",
+ "diperiksa": "2026-12-28T20:34+07:00",
  "negara": "ID",
  "link": {
   "https://rplus.inisemar.my.id/rcti.m3u8": {
@@ -17,31 +17,31 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://live.cnnindonesia.com/transtv/smil:transtv.smil/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://live.cnnindonesia.com/trans7/smil:trans7.smil/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8": {
@@ -101,31 +101,31 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://live.cnnindonesia.com/livecnn/smil:cnntv/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8": {
-   "gagal": 0,
+   "gagal": 1,
    "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "hasil": "ragu",
+   "sebab": "Remote end closed connection without response",
    "terakhir_hidup": "2026-12-28"
   },
   "https://op-flashcon-digdayahd-1.dens.tv/h/h314/S1/mnf.m3u8": {
@@ -228,16 +228,16 @@
   },
   "https://op-flashcon-digdayahd-1.dens.tv/h/h223/01.m3u8": {
    "gagal": 0,
-   "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "mati": true,
+   "hasil": "gagal",
+   "sebab": "papan hak siar (ditandai pemilik)",
    "terakhir_hidup": "2026-12-28"
   },
   "https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8": {
    "gagal": 0,
-   "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "mati": true,
+   "hasil": "gagal",
+   "sebab": "papan hak siar (ditandai pemilik)",
    "terakhir_hidup": "2026-12-28"
   },
   "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8": {
@@ -396,16 +396,16 @@
   },
   "https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8": {
    "gagal": 0,
-   "mati": false,
-   "hasil": "hidup",
-   "sebab": "bergerak",
+   "mati": true,
+   "hasil": "gagal",
+   "sebab": "papan hak siar (ditandai pemilik)",
    "terakhir_hidup": "2026-12-28"
   },
   "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8": {
-   "gagal": 2,
-   "mati": true,
-   "hasil": "gagal",
-   "sebab": "DNS tidak ditemukan",
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
    "terakhir_hidup": "2026-12-28"
   },
   "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8": {
@@ -521,7 +521,7 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://amg17560-fcb-amg17560c1-samsung-gb-9839.playouts.now.amagi.tv/playlist.m3u8": {
-   "gagal": 2,
+   "gagal": 3,
    "mati": true,
    "hasil": "ragu",
    "sebab": "HTTP 403"
@@ -583,6 +583,13 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8": {
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
+   "terakhir_hidup": "2026-12-28"
+  },
+  "https://op-flashcon-digdayahd-1.dens.tv/h/h29/02.m3u8": {
    "gagal": 0,
    "mati": false,
    "hasil": "hidup",
@@ -695,10 +702,10 @@
    "terakhir_hidup": "2026-12-28"
   },
   "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8": {
-   "gagal": 1,
+   "gagal": 0,
    "mati": false,
-   "hasil": "ragu",
-   "sebab": "timed out",
+   "hasil": "hidup",
+   "sebab": "bergerak",
    "terakhir_hidup": "2026-12-28"
   },
   "http://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8": {
@@ -765,6 +772,13 @@
    "terakhir_hidup": "2026-12-28"
   },
   "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8": {
+   "gagal": 0,
+   "mati": false,
+   "hasil": "hidup",
+   "sebab": "bergerak",
+   "terakhir_hidup": "2026-12-28"
+  },
+  "http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8": {
    "gagal": 0,
    "mati": false,
    "hasil": "hidup",

@@ -23,6 +23,8 @@ assert "https://" not in t and t.count('tvg-id="a"') == 1 and t.count("PROBLEM")
 t = daftar_mati(e, {"https://a/1": {"mati": True, "sebab": "HTTP 404"}}, "2026-12-28")
 assert "https://a/1" in t and "https://a/2" not in t and "X=1" in t and "HTTP 404, terakhir hidup: belum pernah" in t
 assert "https://" not in daftar_mati(e, {}, "2026-12-28")
+m = baca('#EXTM3U\n#EXTINF:-1 tvg-id="n" x-mikel-number="20" x-mikel-status="OK",N\n#EXTMIKEL:slate\nhttps://a/s\n' + M[8:])
+assert slate(m) == {"https://a/s"} and slate(e) == set()                 # ditandai tangan: siaran bergerak tapi hanya papan pengumuman
 print("semua uji lulus")
 
 import cek_jadwal as cj

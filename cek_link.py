@@ -127,6 +127,11 @@ def susun(entri, status, hari):
     return "\n".join(out) + "\n", len(ditulis), len(sisa)
 
 
+def slate(entri):
+    """Link yang ditandai pemilik dengan baris #EXTMIKEL:slate: siarannya bergerak, tapi isinya hanya papan pengumuman."""
+    return {u for _, _, opsi, u in entri if u and "#EXTMIKEL:slate" in opsi}
+
+
 def daftar_mati(entri, status, hari):
     """Teks mati.m3u: link yang sedang mati, disimpan untuk dipantau dan bisa hidup lagi. Tidak dibaca aplikasi."""
     out = [f'#EXTM3U x-mikel-updated="{hari}"', "# Dibuat otomatis oleh cek_link.py. Daftar link mati; jangan disunting."]
@@ -152,12 +157,15 @@ def main():
         time.sleep(20)
         with ThreadPoolExecutor(4) as ex: hasil.update(zip(ulang, ex.map(lambda u: periksa(u, link[u]), ulang)))
 
+    papan = slate(entri)
+    for u in papan: hasil[u] = GAGAL, "papan hak siar (ditandai pemilik)"
     baru_gagal = [u for u in link if dihitung(hasil[u][0], di_id) and not lama.get(u, {}).get("gagal")]
     hidup = sum(h == HIDUP for h, _ in hasil.values())
     if hidup == 0 or len(baru_gagal) > BATAS_MASSAL * len(link):
         print(f"DIBATALKAN: {len(baru_gagal)} dari {len(link)} link gagal mendadak, {hidup} hidup. Kemungkinan jaringan pemeriksa. Tidak ada berkas diubah.")
         return 3
     st = {u: perbarui(lama.get(u), *hasil[u], di_id, hari) for u in link}
+    for u in papan: st[u]["mati"] = True
     teks, jml, bisa = susun(entri, st, hari)
     if jml < MIN_CHANNEL or bisa < MIN_CHANNEL:
         print(f"DIBATALKAN: tersisa {bisa} channel, minimal {MIN_CHANNEL}. Tidak ada berkas diubah."); return 3

@@ -7,7 +7,7 @@ Hak siar milik pemiliknya masing-masing. Pemilik siaran yang keberatan bisa memb
 |---|---|---|
 | `mikel-tv.m3u` | daftar yang dibaca aplikasi, hanya link yang hidup | `cek_link.py` |
 | `mati.m3u` | link yang sedang mati; kembali ke daftar utama saat hidup lagi | `cek_link.py` |
-| `sumber.m3u` | semua link, induk | pemilik, dengan tangan |
+| `sumber.m3u` | semua link, induk. Baris `#EXTMIKEL:slate` di atas URL = siarannya hanya papan "hak siar", masuk daftar mati sampai baris itu dihapus | pemilik, dengan tangan |
 | `jadwal.json` | pertandingan bola yang pasti tayang di channel TV | pemantau, minimal dua sumber |
 | `aplikasi/` | APK terbaru dan `versi.json`, dibaca tombol Cek update di aplikasi | pemilik, saat rilis |
 | `status.json`, `LAPORAN.md` | hasil pemeriksaan terakhir | `cek_link.py` |

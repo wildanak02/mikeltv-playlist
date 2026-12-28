@@ -66,8 +66,6 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h314/S2/mnf.m3u8
 #EXTINF:-1 tvg-id="beritasatu" group-title="Berita" x-mikel-number="14" x-mikel-status="OK",BeritaSatu
 https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu
 #EXTINF:-1 tvg-id="tvri" group-title="Berita" x-mikel-number="15" x-mikel-status="OK",TVRI
-https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-#EXTINF:-1 tvg-id="tvri" group-title="Berita" x-mikel-number="15" x-mikel-status="OK",TVRI
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
 #EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
@@ -103,16 +101,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h313/S1/mnf.m3u8
 #EXTINF:-1 tvg-id="btv" group-title="Nasional" x-mikel-number="19" x-mikel-status="OK",BTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h313/stream.m3u8?app_type=web&userid=lite&chname=BTV
-#EXTINF:-1 tvg-id="net" group-title="Nasional" x-mikel-number="20" x-mikel-status="OK",NET
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-#EXTVLCOPT:http-origin=https://www.dens.tv
-#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-https://op-flashcon-digdayahd-1.dens.tv/h/h223/01.m3u8
-#EXTINF:-1 tvg-id="net" group-title="Nasional" x-mikel-number="20" x-mikel-status="OK",NET
-#EXTVLCOPT:http-referrer=https://www.dens.tv/
-#EXTVLCOPT:http-origin=https://www.dens.tv
-#EXTVLCOPT:http-user-agent=DENSGO/3.00.00 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
-https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
+#EXTINF:-1 tvg-id="net" group-title="Nasional" x-mikel-number="20" x-mikel-status="PROBLEM",NET
 #EXTINF:-1 tvg-id="channeljowo" group-title="Nasional" x-mikel-number="22" x-mikel-status="OK",Channel Jowo
 #EXTVLCOPT:http-referrer=https://www.dens.tv/
 #EXTVLCOPT:http-origin=https://www.dens.tv
@@ -166,6 +155,8 @@ https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 #EXTINF:-1 tvg-id="tvriworld" group-title="Nasional" x-mikel-number="35" x-mikel-status="OK",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 #EXTINF:-1 tvg-id="tvriworld" group-title="Nasional" x-mikel-number="35" x-mikel-status="OK",TVRI World
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1 tvg-id="tvriworld" group-title="Nasional" x-mikel-number="35" x-mikel-status="OK",TVRI World
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld-avc1_900000=10002-mp4a_96000=20002.m3u8
 #EXTINF:-1 tvg-id="uchannel" group-title="Nasional" x-mikel-number="36" x-mikel-status="OK",U Channel
 https://srs.u-channel.tv/live/uchannel-tv.m3u8
@@ -186,9 +177,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h244/index.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h244/02.m3u8
 #EXTINF:-1 tvg-id="iamchannel" group-title="Nasional" x-mikel-number="49" x-mikel-status="OK",I Am Channel
 https://61146e7ab7a66.streamlock.net:8089/tes/1/chunklist.m3u8
-#EXTINF:-1 tvg-id="mdtv" group-title="Nasional" x-mikel-number="50" x-mikel-status="OK",MDTV
-https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8
-#EXTINF:-1 tvg-id="theindonesiachannel" group-title="Nasional" x-mikel-number="51" x-mikel-status="PROBLEM",The Indonesia Channel
+#EXTINF:-1 tvg-id="mdtv" group-title="Nasional" x-mikel-number="50" x-mikel-status="PROBLEM",MDTV
+#EXTINF:-1 tvg-id="theindonesiachannel" group-title="Nasional" x-mikel-number="51" x-mikel-status="OK",The Indonesia Channel
+https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 #EXTINF:-1 tvg-id="axnasiaindonesia" group-title="Film" x-mikel-number="101" x-mikel-status="PROBLEM",AXN Asia Indonesia
 #EXTINF:-1 tvg-id="cinemaxasia" group-title="Film" x-mikel-number="106" x-mikel-status="PROBLEM",Cinemax Asia
 #EXTINF:-1 tvg-id="fxlife" group-title="Film" x-mikel-number="109" x-mikel-status="PROBLEM",FX Life
@@ -261,6 +252,10 @@ https://d25tgymtnqzu8s.cloudfront.net/main/VPxRb6/dl_1080p.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h22/index.m3u8?app_type=web&userid=lite&chname=CCTV-4
 #EXTINF:-1 tvg-id="cna" group-title="Berita" x-mikel-number="408" x-mikel-status="OK",CNA (Singapura)
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="cna" group-title="Berita" x-mikel-number="408" x-mikel-status="OK",CNA (Singapura)
+#EXTVLCOPT:http-referrer=https://www.dens.tv/
+#EXTVLCOPT:http-origin=https://www.dens.tv
+https://op-flashcon-digdayahd-1.dens.tv/h/h29/02.m3u8
 #EXTINF:-1 tvg-id="dwenglish" group-title="Berita" x-mikel-number="409" x-mikel-status="OK",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-id="france24" group-title="Berita" x-mikel-number="410" x-mikel-status="OK",France 24 (Prancis)
@@ -329,6 +324,8 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h312/index.m3u8?app_type=web&userid=li
 https://ott.tv5monde.com/Content/HLS/Live/channel(style1)/index.m3u8
 #EXTINF:-1 tvg-id="arirang" group-title="Internasional" x-mikel-number="901" x-mikel-status="OK",Arirang
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="arirang" group-title="Internasional" x-mikel-number="901" x-mikel-status="OK",Arirang
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="bbcearth" group-title="Internasional" x-mikel-number="902" x-mikel-status="OK",BBC Earth
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="banjartv" group-title="Daerah" x-mikel-number="911" x-mikel-status="OK",Banjar TV
