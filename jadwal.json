@@ -2,17 +2,6 @@
  "format": 1,
  "matches": [
   {
-   "away": "Brighton & Hove Albion",
-   "channel": "sctv",
-   "home": "Tottenham Hotspur",
-   "league": "Premier League",
-   "sources": [
-    "https://www.mediansport.com/2026/12/jadwal-liga-inggris-pekan-18-rabu-kamis.html",
-    "https://indopoint.online/2026/12/29/everton-manchester-city-hingga-aston-villa-liverpool-meramaikan-akhir-tahun/"
-   ],
-   "start": "2026-12-30T02:30+07:00"
-  },
-  {
    "away": "Arsenal",
    "channel": "sctv",
    "home": "Fulham",
@@ -24,5 +13,5 @@
    "start": "2026-12-31T02:30+07:00"
   }
  ],
- "updated": "2026-12-29T09:52+07:00"
+ "updated": "2026-12-30T09:52+07:00"
 }
