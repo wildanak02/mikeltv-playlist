@@ -1,1 +1,50 @@
-{"format":1,"matches":[{"away":"AC Milan","channel":"antv","home":"Monza","league":"Serie A","sources":["https://mediabola.net/ac-milan-vs-monza/","https://matchguide.tv/it/match/2027-01-02/monza-ac-milan"],"start":"2027-01-03T02:45+07:00"},{"away":"Sassuolo","channel":"antv","home":"Inter Milan","league":"Serie A","sources":["https://mediabola.net/inter-milan-vs-sassuolo/","https://matchguide.tv/it/match/2027-01-03/inter-sassuolo"],"start":"2027-01-03T18:30+07:00"},{"away":"Tottenham Hotspur","channel":"sctv","home":"Manchester City","league":"Premier League","sources":["https://mediabola.net/manchester-city-vs-tottenham-3-januari-2027/923677/","https://www.bola.net/inggris/jadwal-liga-inggris-di-sctv-pekan-ini-3-4-januari-2027-40e03d.html"],"start":"2027-01-03T23:30+07:00"}],"updated":"2027-01-01T09:53+07:00"}
+{
+  "format": 1,
+  "updated": "2027-01-02T09:52+07:00",
+  "matches": [
+    {
+      "start": "2027-01-02T22:00+07:00",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "channel": "moji",
+      "sources": [
+        "https://www.jadwaltv.net/85726/jadwal-film-dan-sepakbola-2-januari-2027.html",
+        "https://www.obnews.co/Index/flowNewsDetail/id/19259565.html"
+      ]
+    },
+    {
+      "away": "AC Milan",
+      "channel": "antv",
+      "home": "Monza",
+      "league": "Serie A",
+      "sources": [
+        "https://mediabola.net/ac-milan-vs-monza/",
+        "https://matchguide.tv/it/match/2027-01-02/monza-ac-milan"
+      ],
+      "start": "2027-01-03T02:45+07:00"
+    },
+    {
+      "away": "Sassuolo",
+      "channel": "antv",
+      "home": "Inter Milan",
+      "league": "Serie A",
+      "sources": [
+        "https://mediabola.net/inter-milan-vs-sassuolo/",
+        "https://matchguide.tv/it/match/2027-01-03/inter-sassuolo"
+      ],
+      "start": "2027-01-03T18:30+07:00"
+    },
+    {
+      "away": "Tottenham Hotspur",
+      "channel": "sctv",
+      "home": "Manchester City",
+      "league": "Premier League",
+      "sources": [
+        "https://mediabola.net/manchester-city-vs-tottenham-3-januari-2027/923677/",
+        "https://www.bola.net/inggris/jadwal-liga-inggris-di-sctv-pekan-ini-3-4-januari-2027-40e03d.html"
+      ],
+      "start": "2027-01-03T23:30+07:00"
+    }
+  ]
+}
